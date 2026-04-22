@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SuperManager",
+	"Description": "Editor extension plugin providing custom Content Browser asset actions, a Slate-based Advanced Deletion tab, level actor selection locking, and Scene Outliner column integration.",
+	"Category": "Editor",
+	"CreatedBy": "Nicolas Bertoa",
+	"CreatedByURL": "https://nbertoa.wordpress.com",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SuperManager",
+			"Type": "Editor",
+			"LoadingPhase": "PreDefault"
+		}
+	]
+}

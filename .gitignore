@@ -1,0 +1,28 @@
+# Unreal Engine generated directories — never commit these
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Content folder — assets are binary and too large for Git
+Content/
+
+# Compiled plugin binaries
+Plugins/SuperManager/Binaries/
+Plugins/SuperManager/Intermediate/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS
+.DS_Store
+Thumbs.db
